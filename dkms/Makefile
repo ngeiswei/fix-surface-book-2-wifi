@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-2.0-only
 # DKMS build for the PCIe front-end only.
 #
 # The core mwifiex.ko stays the in-tree module; this package only replaces

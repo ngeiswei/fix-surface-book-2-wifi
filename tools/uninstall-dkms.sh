@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-2.0-only
 # Remove the DKMS-packaged fix and go back to the stock in-tree driver.
 #
 #   sudo tools/uninstall-dkms.sh

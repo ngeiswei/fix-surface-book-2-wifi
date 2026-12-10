@@ -66,3 +66,9 @@ sudo tools/driver.sh stock             # or just reboot
   `DO_FLR_ON_BRIDGE` half is not included (not needed for this failure).
 - Investigation, logs, history and caveats: [`docs/NOTES.md`](docs/NOTES.md).
 - Kernel code is GPL-2.0.
+
+## License
+
+GPL-2.0-only — see [LICENSE](LICENSE). The driver code and `patches/` derive
+from the Linux kernel; `patches/0002-…` is adapted from linux-surface
+(Tsuchiya Yuto) and keeps its original authorship in the patch header.

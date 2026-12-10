@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-2.0-only
 # Build a patched mwifiex_pcie.ko against the exact running Ubuntu kernel.
 #
 # No root needed: the Ubuntu kernel source is downloaded and extracted

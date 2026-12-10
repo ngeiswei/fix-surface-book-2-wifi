@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-2.0-only
 # Install the tested mwifiex_pcie fix (candidate B: QUIRK_NO_BRIDGE_D3) as a
 # DKMS module, so it is rebuilt automatically on every Ubuntu kernel update.
 #

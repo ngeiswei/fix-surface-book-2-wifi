@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-2.0-only
 # Reproducible s2idle suspend/resume cycles with automatic RTC wake.
 # Captures everything needed to tell a healthy resume from a broken one.
 #
